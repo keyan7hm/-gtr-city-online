@@ -1,0 +1,12 @@
+{
+  "name": "gtr-city-online",
+  "version": "1.0.0",
+  "description": "GTR City Online Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
